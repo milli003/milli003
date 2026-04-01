@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-- 🌱 I’m currently learning **Power BI, Power Query Editor**
+- 🌱 I’m currently learning ** Microsoft Fabric , Power BI**
 
 - 💬 Ask me about **SQL, Data Visualization, Data Management, Python, C++**
 
